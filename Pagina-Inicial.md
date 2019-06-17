@@ -1,1 +1,0 @@
-# Quartz-VM-Wordcode: ## wiki!
