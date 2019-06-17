@@ -1,1 +1,1 @@
-Welcome to the Quartz-VM-Wordcode wiki!
+Quartz-VM-Wordcode: ## wiki!
