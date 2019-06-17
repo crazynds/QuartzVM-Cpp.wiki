@@ -13,4 +13,4 @@
 A workspace é uma memoria de tamanho estático, ou seja, que não altera durante a execução da VM. Enquanto a memoria de uso geral é vinculada a um contexto, a workspace é vinculada a cada Thread, sendo impossível que outra Thread acesse a workspace uma da outra. Por padrão, cada workspace tem um tamanho de 2KB. Para a utilização das instruções, a maioria suportará o uso da Workspace, principalmente para atividades mais complexas. Sempre que é usado algum slot da workspace, não ocorre nenhuma verificação, pela workspace ter tamanho constante; isso faz da workspace mais rápida para a execução de instruções.
 
 O tamanho de cada slots da workspace é de 64 bits, sendo assim, impossibilitando a invasão entre as memórias. Existe apenas um tipo de acesso a memoria workspace, o acesso estático:
- - Acesso estático: Acesso por um valor constante. (W(0)) = Workspace no slot 0;
+ - Acesso estático: Acesso por um valor constante. (W(0) = Workspace no slot 0)
